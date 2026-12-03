@@ -106,7 +106,7 @@ Extract at most three reusable patterns. Each pattern needs: trigger, underlying
 
 ## 13. Checkpoint
 
-Ask 1–3 questions that test transfer, not memory. Good questions ask the learner to predict a state transition, identify the source of truth, or name the next file/API to inspect. In Learning mode, wait for the attempt before giving the answer unless the user asks for it.
+Ask questions that test transfer, not memory. Good questions ask the learner to predict a state transition, identify the source of truth, or name the next file/API to inspect. In `Learning`, ask exactly two questions after each module and wait for the learner's attempt before giving the answer unless the user asks for it. `Assisted` may use fewer checkpoints for speed; `Delivery` records the verification gap without waiting.
 
 ## Output skeleton
 
@@ -135,4 +135,5 @@ Mental model:
 
 Checkpoint:
 1. ...
+2. ...
 ```

@@ -2,7 +2,7 @@ interface:
   display_name: "Personal Learning Code Review"
   short_description: "用功能链路训练独立读代码与审查能力"
   brand_color: "#2563EB"
-  default_prompt: "Use $personal-learning-code-review to review this change as a learning session, trace the functional and data flow, and challenge my understanding."
+  default_prompt: "Use $personal-learning-code-review in Learning mode: route by Mode × Scope × Domain, reconstruct the causal chain, trace functional/data flow and evidence, then ask exactly two checkpoints after each module before waiting for my attempt."
 
 policy:
   allow_implicit_invocation: true

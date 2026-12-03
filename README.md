@@ -1,8 +1,10 @@
 # Personal Learning Code Review
 
-一个给个人开发者使用的学习型代码审查 Skill：先建立 Scope、功能链路和数据流，再判断实现风险，最后用 checkpoint 检查是否真的理解。
+一个给个人开发者使用的学习型工程审查 Skill：先建立 Scope、功能链路和数据流，再解释系统因果链、判断实现风险，最后用 checkpoint 检查是否真的理解。
 
-它特别适合 React/TypeScript 前端、API contract 对齐、state ownership、父子 props/event、`useEffect`、列表/详情一致性，以及 Mock/API 边界审查。
+它特别适合 React/TypeScript 前端、API contract 对齐、state ownership、父子 props/event、`useEffect`、列表/详情一致性、Mock/API 边界、机器人 ROS 2、算法实现、Python/backend、代码自主重建和答辩准备。
+
+V2 的入口是 `Mode × Scope × Domain` 路由：不会把所有参考资料一次性塞进上下文，而是根据证据加载对应模块。C/OS、security 和 quant 目前是明确标记的后续或轻量专项，不会伪装成完整领域课程。
 
 ## 三种模式
 
@@ -20,6 +22,12 @@
 Use $personal-learning-code-review in Learning mode. Review this React/TypeScript change. First map Scope → Intent → Functional Chain → Data Flow, then ask me two checkpoints before giving the final verdict.
 ```
 
+系统理解/机器人项目示例：
+
+```text
+Use $personal-learning-code-review in Learning mode. Reconstruct this robotics system from Problem → Root Cause → Constraints → Alternatives → Trade-offs → Decision → Implementation → Evidence → Limitations. Route the review by scope and domain, load only the relevant references, and ask exactly two checkpoints after each module.
+```
+
 ## 设计原则
 
 - 不从单行语法开始，先从真实用户动作和上下游关系开始。
@@ -34,15 +42,38 @@ SKILL.md
 agents/openai.yaml
 references/
   workflow.md
+  routing.md
+  system-understanding.md
+  autonomous-reconstruction.md
+  engineering-decision-chain.md
+  algorithm-math-implementation.md
+  robotics-ros2.md
+  python-backend.md
+  viva.md
+  checkpoints.md
   frontend-react-typescript.md
   templates.md
   evidence-and-verification.md
   source-attribution.md
+eval/
+  run-checks.sh
+  checklist.md
+  fixtures/
 ```
 
 ## 许可
 
 本仓库文件使用MIT License。参考来源和许可说明见[references/source-attribution.md](references/source-attribution.md)。
+
+## V2 验证
+
+在仓库根目录运行：
+
+```bash
+bash eval/run-checks.sh
+```
+
+这会检查入口引用、必需模块、YAML、MIT 许可、React 兼容性、四类领域夹具和 checkpoint 规则。它是静态/结构性检查，不等同于模型评测、真实后端验证或真实 ROS 运行。
 
 ## GitHub兜底推送
 
